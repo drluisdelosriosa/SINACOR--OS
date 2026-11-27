@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -f \"$CLAUDE_PROJECT_DIR/00_TABLERO.md\" ]; then echo '=== 00_TABLERO.md (estado actual; actualízalo al terminar la sesión) ==='; cat \"$CLAUDE_PROJECT_DIR/00_TABLERO.md\"; fi"
+          }
+        ]
+      }
+    ]
+  }
+}
