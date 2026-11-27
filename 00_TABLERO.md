@@ -1,14 +1,29 @@
 # Tablero — pendientes vivos
-*Actualizado: 27-nov-2026*
+*Verificado contra Gmail, Drive, Calendar y la convocatoria oficial: 27-nov-2026*
 
+## Residencia IMSS — Medicina Interna HGR 66 Cd. Juárez
 | Urgencia | Fecha | Pendiente | Estado / siguiente acción |
 |---|---|---|---|
-| 🔴 Crítico | 24–26 nov 2026 (ventana ya pasó) | Aceptar Carta Compromiso y descargar **Carta de Pre-aceptación** (una sola descarga) | **Confirmar si se hizo.** Si no, revisar el portal IMSS ya y escribir a posgrado.residentes. |
-| 🔴 Crítico | — | Subir **Ficha de Registro e Inscripción firmada** a la carpeta de la residencia en Drive | Pendiente |
-| 🟠 Alto | dic 2026 – feb 2027 | Cita OOAD Chihuahua: examen médico, psicométrico y presentación | Esperar fecha en la carta |
-| 🟠 Alto | Cita presencial | Originales: acta de nacimiento, acta de matrimonio, acta del hijo | Reunir |
-| 🟡 Medio | Pronto | Correo al Tec pidiendo constancia oficial de internado con calificación | Borrador sin enviar |
-| 🟡 Medio | Antes de marzo | Dejar Sinacor Médica organizada; mudanza a Cd. Juárez | Sin iniciar |
-| 🟢 Inicio | 1-mar-2027 | Inducción e inicio de residencia | — |
+| 🔴 | **Lun 30 nov, temprano** | **Llamar al OOAD Chihuahua (CPEI)**: 614 413 0404 ext. 1142 (o 614 414 3156). Agendar cita de recepción + examen médico + psicométrico. Horario 08:00–16:00 h hora Chihuahua (1 h adelante de Culiacán) | Franz Pérez lo exige: **cita previa obligatoria, no ir directo al hospital** |
+| 🔴 | **30 nov – 4 dic** | Presentarse en OOAD Chihuahua: Av. Universidad 1105, esq. José María Marí, Col. San Felipe Viejo, Chihuahua | Confirmar vuelo/traslado Culiacán→Chihuahua (evento de calendario lo pide) |
+| 🟠 | Antes de ir | Imprimir la Carta de Pre-aceptación, **fecharla y firmarla**. Llevar copias de Constancia de Servicio Social, Título y Cédula Federal, INE/CURP | PDF ya en Drive; falta impresión y firma |
+| 🟠 | En la llamada | Preguntar la lista exacta de documentos adicionales en original/copia (RFC, NSS, domicilio, fotos, cuenta bancaria, actas) y ayuno/duración de exámenes | Franz dijo que la CPEI la da al agendar |
+| 🟠 | 25–28 nov | Constancia física de Internado (Tec, REF5775165-261027) | **No verificado** el estatus actual; revisar hilo del Tec |
+| 🟡 | Tras dictamen APTO | Canjear Pre-aceptación por Carta de Aceptación y Presentación | — |
+| 🟢 | 1 mar 2027 | Inicio de residencia. Beca puede tardar por alta en nómina | — |
 
-Archivo: la Constancia de selección (vigencia al 18-nov-2026) ya venció; conservar el original impreso.
+## Otros frentes (vienen del tablero en Drive, 25-nov; no re-verificados hoy)
+| Urgencia | Fecha | Frente | Acción |
+|---|---|---|---|
+| 🟠 | 25–27 nov | GREHTA / RIHTA | Actualizar borrador a dra.silviapalomo@grehta.org con cifras REMECAR y dar OK |
+| 🟠 | 25–29 nov | Red Noroeste / HHT | Contactar al Dr. Jorge Cortés Lawrenz (CIMA Hermosillo) por 5 variables pendientes |
+| 🟠 | Dic 1.ª sem | Congreso REMECAR | Auditar 64 super-respondedores sin estatina; correr pipeline REMECAR-EVOLOCUMAB-AGE |
+| 🟠 | Con Dr. Odín | IA-ECG Salud Digna × Mayo | Revisar One-Pager Ejecutivo |
+| 🟡 | 8–12 dic | Código Infarto | Corte de 20 min con Dr. Odín y Carlos Castro; formalizar rol remoto desde Juárez |
+| 🟠 | Dic 2026 | Sinacor | Cerrar plan de transición, médico relevo C1, Responsable Sanitario COFEPRIS |
+
+## Hecho
+- ✅ 24-nov: Carta Compromiso aceptada y Carta de Pre-aceptación descargada (única descarga). Folio ENARM 55662 / Registro IMSS 709710.
+- ✅ 24-nov: correo a franz.perez@imss.gob.mx (cc posgrado.residentes). **Respondió el 25-nov** (ver `01_RESIDENCIA_IMSS/2026-11-27_VERIFICACION_FUENTES.md`).
+- ✅ 18-nov: expediente digital de 12 archivos validado sin observaciones; Ficha de Registro firmada.
+- ✅ Constancia de selección (vigencia al 18-nov-2026): cumplió su función.
