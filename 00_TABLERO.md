@@ -8,8 +8,9 @@
 | 🔴 | **30 nov – 4 dic** | Presentarse en OOAD Chihuahua: Av. Universidad 1105, esq. José María Marí, Col. San Felipe Viejo, Chihuahua | **Sin vuelo ni traslado a Chihuahua en el calendario.** Hoy aparece un vuelo HMO→Monterrey (VB 7409, 08:37). Definir fecha y transporte tras agendar la cita |
 | 🟠 | Antes de ir | Imprimir la Carta de Pre-aceptación, **fecharla y firmarla**. Llevar copias de Constancia de Servicio Social, Título y Cédula Federal, INE/CURP | PDF ya en Drive; falta impresión y firma |
 | 🟠 | En la llamada | Preguntar la lista exacta de documentos adicionales en original/copia (RFC, domicilio, fotos, cuenta bancaria, actas; el NSS ya lo tienes) y ayuno/duración de exámenes | Franz dijo que la CPEI la da al agendar |
-| 🟠 | 25–28 nov | Constancia física de Internado (Tec, REF5775165-261027) | **No verificado** el estatus actual; revisar hilo del Tec |
+| 🟠 | Lun 30 o mar 1-dic | **Constancia de Internado LISTA en TECservices desde el 20-nov** (sótano CETEC, Monterrey, L–V 8–17 h, REF5775165-261027). La recoge **Ana Sofía De los Ríos Arce** con carta poder + copia de INE de ambos | Paquete en `01_RESIDENCIA_IMSS/2026-11-29_PAQUETE_PARA_HERMANA.md`. Guardan 3 meses (hasta ~feb-2027) |
 | 🟢 | 27-nov | **NSS asignado** (correo de IMSS Digital con tarjeta NSS y comprobante). Guardar los PDF en `01_RESIDENCIA_IMSS/` (no subir al repo) | Hecho; falta archivarlo y registrar AFORE si aplica |
+| 🔴 | **Mié 2-dic, 6:00 am** | Salida a Chihuahua | Tener listo antes: cita agendada, carta impresa y firmada, copias, constancia de internado |
 | 🟡 | Tras dictamen APTO | Canjear Pre-aceptación por Carta de Aceptación y Presentación | — |
 | 🟢 | 1 mar 2027 | Inicio de residencia. Beca puede tardar por alta en nómina | — |
 

@@ -8,7 +8,7 @@ Presente
 
 Por medio de la presente, yo **Luis Fernando De los Ríos Arce**, exalumno de Médico Cirujano, matrícula **A01113564**, autorizo a:
 
-**[NOMBRE COMPLETO DE LA PERSONA AUTORIZADA]**
+**ANA SOFÍA DE LOS RÍOS ARCE**
 
 para que en mi nombre y representación **recoja mi Constancia de término de Internado de Pregrado con calificación**, solicitud con referencia **REF5775165-261027**.
 
@@ -20,7 +20,7 @@ Firma del titular: _______________________
 Luis Fernando De los Ríos Arce
 
 Firma de la persona autorizada: _______________________
-[Nombre completo]
+Ana Sofía De los Ríos Arce
 
 **Testigos (opcional según la unidad)**
 Nombre y firma: _______________________

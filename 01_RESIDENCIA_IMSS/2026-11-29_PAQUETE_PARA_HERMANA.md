@@ -27,7 +27,7 @@
 > No subas INE, CURP ni actas a ningún servicio externo. Solo compártelos con tu hermana directamente.
 
 ## Mensaje listo para WhatsApp
-> Hola, [nombre]. Salgo el miércoles a las 6:00 am a Chihuahua para mis trámites de la residencia del IMSS. Necesito tu ayuda con dos cosas:
+> Hola, Ana Sofía. Salgo el miércoles a las 6:00 am a Chihuahua para mis trámites de la residencia del IMSS. Necesito tu ayuda con dos cosas:
 > 1) Recoger mi constancia de internado en el Tec (TECservices, sótano del edificio CETEC, L–V 8:00–17:00, ref. REF5775165-261027). Te paso una carta poder firmada y copia de mi INE. Llévate tu INE también y copia.
 > 2) Imprimir 2 copias de mi carta de pre-aceptación y de mi servicio social, título y cédula antes del miércoles.
 > Si puedes, escanéala al recogerla y mándame el PDF. El original mándalo por mensajería a [dirección]. Gracias.
